@@ -2,6 +2,8 @@
 
 This is a fork of [Mazer](https://github.com/zuramai/mazer) (a free Bootstrap 5 admin template, MIT licence), turned into **ShopPulse**, an admin dashboard for an electronics store. Every number, chart and table on the three ShopPulse pages comes from a JSON dataset. They read it through one API client, which can either answer from the bundled `data.json` file or call real HTTP endpoints. A small mock server that implements those endpoints is included.
 
+**Live demo:** https://surya0925.github.io/mazer/ (deployed by GitHub Actions on every push to `main`)
+
 > Front-end skill assessment (Task 3). The original Mazer README is kept as [`README_MAZER.md`](README_MAZER.md).
 
 ![Dashboard, light theme](docs/screenshots/dashboard-light.png)
@@ -133,6 +135,9 @@ src/
             ├── core/queries.js         shared query logic
             └── pages/{dashboard,orders,inventory}.js
 ```
+
+## Deployment
+`.github/workflows/deploy-pages.yml` runs the tests, builds with Vite and publishes `dist/` to GitHub Pages on every push to `main`. One-time setup: **Settings → Pages → Source: GitHub Actions**. The build uses relative asset paths (`base: './'`), so it works under `/mazer/` with no extra configuration. GitHub Pages is static, so the live site runs in local-JSON mode. Point it at a hosted API with `?api=https://…`.
 
 ## Verification
 - `yarn test`: 6 tests covering summary shape, the pro-rated KPI maths, filter/search/sort/pagination, page clamping, status validation and stock filters.
