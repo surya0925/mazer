@@ -4,6 +4,9 @@
   "description": "Free and Open-source Bootstrap 5 Admin Dashboard Template and Landing Page",
   "scripts": {
     "dev": "vite",
+    "mock-api": "node mock-server/server.mjs",
+    "generate-data": "node scripts/generate-data.mjs",
+    "test": "node --test tests/*.test.mjs",
     "build": "vite build && npm run prettify",
     "watch": "vite build --watch",
     "prod-rtl": "npm run build && rtl",
