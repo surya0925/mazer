@@ -1,0 +1,17 @@
+// ShopPulse brand tokens
+// ----------------------
+// Single source of truth for the customised theme. Both the light build
+// (app.scss → _variables.scss) and the dark build (themes/dark/app-dark.scss)
+// import this file, so changing a value here re-skins the whole template.
+
+$brand-primary:        #0b7a6e !default;  // deep teal — 5.2:1 contrast with white text
+$brand-primary-light:  #5fd3c3 !default;  // teal used for text/links on dark surfaces
+$brand-accent:         #f59e0b !default;  // amber — highlights & warnings in charts
+$brand-ink:            #16353a !default;  // headings + sidebar links (teal-tinted navy)
+$brand-surface:        #f3f7f6 !default;  // page background (light)
+
+// Chart palette — mirrored in JS (assets/static/js/shoppulse/ui.js → CHART_COLORS)
+$brand-chart-1: #0b7a6e;
+$brand-chart-2: #6366f1;
+$brand-chart-3: #f59e0b;
+$brand-chart-4: #e5487a;
