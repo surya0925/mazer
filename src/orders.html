@@ -1,0 +1,111 @@
+{% set title = 'Orders' %}
+{% set filename = 'orders.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block styles %}
+<link rel="stylesheet" href="assets/extensions/toastify-js/src/toastify.css">
+{% endblock %}
+
+{% block content %}
+<div class="sp-page-head">
+    <div>
+        <h3>Orders</h3>
+        <p class="sp-subtitle" id="orders-subtitle">Search, filter and update customer orders.</p>
+    </div>
+    <div class="d-flex gap-2 flex-wrap">
+        <button type="button" class="btn btn-outline-secondary d-none" id="reset-local" title="Discard status changes saved in this browser">
+            <i class="bi bi-arrow-counterclockwise me-1"></i> Reset local edits
+        </button>
+        <button type="button" class="btn btn-primary" id="export-csv"><i class="bi bi-download me-1"></i> Export CSV</button>
+    </div>
+</div>
+
+<div class="page-content">
+    <div class="card">
+        <div class="card-header">
+            <div class="status-pills" id="status-pills" role="group" aria-label="Filter by status"></div>
+        </div>
+        <div class="card-body">
+            <form class="row g-2 align-items-end mb-3" id="filters" role="search" onsubmit="return false">
+                <div class="col-12 col-lg-5">
+                    <label for="f-search" class="form-label small fw-bold">Search</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-search"></i></span>
+                        <input type="search" class="form-control" id="f-search" name="search" placeholder="Order ID, customer, email, city or product" autocomplete="off">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <label for="f-channel" class="form-label small fw-bold">Channel</label>
+                    <select class="form-select" id="f-channel" name="channel">
+                        <option value="">All channels</option>
+                        <option>Website</option>
+                        <option>Mobile App</option>
+                        <option>Marketplace</option>
+                        <option>Retail POS</option>
+                    </select>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <label for="f-size" class="form-label small fw-bold">Rows</label>
+                    <select class="form-select" id="f-size" name="pageSize">
+                        <option>10</option><option>25</option><option>50</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2 d-grid">
+                    <button type="button" class="btn btn-light" id="f-clear"><i class="bi bi-x-lg me-1"></i> Clear filters</button>
+                </div>
+            </form>
+
+            <p class="small text-muted mb-2" id="result-summary" aria-live="polite">&nbsp;</p>
+
+            <div class="table-responsive">
+                <table class="table table-hover sp-table table-stack" id="orders-table">
+                    <caption class="visually-hidden">Orders. Column headers with arrows can be sorted.</caption>
+                    <thead>
+                        <tr>
+                            <th data-sort="id" tabindex="0" scope="col">Order</th>
+                            <th data-sort="customer" tabindex="0" scope="col">Customer</th>
+                            <th data-sort="placedAt" tabindex="0" scope="col">Placed</th>
+                            <th data-sort="channel" tabindex="0" scope="col">Channel</th>
+                            <th scope="col">Items</th>
+                            <th data-sort="status" tabindex="0" scope="col">Status</th>
+                            <th data-sort="total" tabindex="0" scope="col" class="num">Total</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-body"></tbody>
+                </table>
+            </div>
+        </div>
+        <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <span class="small text-muted" id="page-info"></span>
+            <nav aria-label="Orders pages"><ul class="pagination pagination-primary mb-0" id="pagination"></ul></nav>
+        </div>
+    </div>
+</div>
+
+<!-- Order detail modal (filled from GET /orders/:id) -->
+<div class="modal fade" id="order-modal" tabindex="-1" aria-labelledby="order-modal-title" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable modal-fullscreen-sm-down">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="order-modal-title">Order</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="order-modal-body"></div>
+            <div class="modal-footer justify-content-between">
+                <form class="d-flex gap-2 align-items-center" id="status-form">
+                    <label for="status-select" class="small fw-bold text-nowrap">Update status</label>
+                    <select class="form-select form-select-sm" id="status-select"></select>
+                    <button type="submit" class="btn btn-sm btn-primary text-nowrap" id="status-save">Save</button>
+                </form>
+                <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block js %}
+<script src="assets/extensions/toastify-js/src/toastify.js"></script>
+<script type="module" src="assets/static/js/shoppulse/pages/orders.js"></script>
+{% endblock %}
