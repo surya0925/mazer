@@ -1,0 +1,51 @@
+{% set title = 'Inventory' %}
+{% set filename = 'inventory.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block content %}
+<div class="sp-page-head">
+    <div>
+        <h3>Inventory</h3>
+        <p class="sp-subtitle" id="inv-subtitle">Stock levels against reorder points.</p>
+    </div>
+</div>
+
+<div class="page-content">
+    <div class="card">
+        <div class="card-body">
+            <form class="row g-2 align-items-end" id="inv-filters" onsubmit="return false">
+                <div class="col-12 col-md-5">
+                    <label for="inv-search" class="form-label small fw-bold">Search</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-search"></i></span>
+                        <input type="search" class="form-control" id="inv-search" placeholder="Product name or SKU" autocomplete="off">
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-3">
+                    <label for="inv-category" class="form-label small fw-bold">Category</label>
+                    <select class="form-select" id="inv-category"><option value="">All categories</option></select>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4">
+                    <span class="form-label small fw-bold d-block">Stock</span>
+                    <div class="btn-group w-100" role="group" aria-label="Stock filter" id="inv-stock">
+                        <input type="radio" class="btn-check" name="stock" id="stock-all" value="" checked>
+                        <label class="btn btn-outline-primary" for="stock-all">All</label>
+                        <input type="radio" class="btn-check" name="stock" id="stock-low" value="low">
+                        <label class="btn btn-outline-primary" for="stock-low">Needs reorder</label>
+                        <input type="radio" class="btn-check" name="stock" id="stock-out" value="out">
+                        <label class="btn btn-outline-primary" for="stock-out">Out</label>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <p class="small text-muted" id="inv-summary" aria-live="polite">&nbsp;</p>
+    <div class="row" id="inv-grid"></div>
+</div>
+{% endblock %}
+
+{% block js %}
+<script type="module" src="assets/static/js/shoppulse/pages/inventory.js"></script>
+{% endblock %}
