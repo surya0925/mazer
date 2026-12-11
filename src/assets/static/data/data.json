@@ -1,0 +1,3517 @@
+{
+  "meta": {
+    "store": "ShopPulse Electronics",
+    "currency": "INR",
+    "locale": "en-IN",
+    "asOf": "2026-12-10T12:30:00.000Z",
+    "monthlyRevenueTarget": 7500000,
+    "version": 1
+  },
+  "salesHistory": [
+    {
+      "month": "2026-01",
+      "orders": 1068,
+      "revenue": 4500552,
+      "visitors": 44349,
+      "refunds": 20
+    },
+    {
+      "month": "2026-02",
+      "orders": 1064,
+      "revenue": 4596480,
+      "visitors": 44122,
+      "refunds": 19
+    },
+    {
+      "month": "2026-03",
+      "orders": 838,
+      "revenue": 3492784,
+      "visitors": 29935,
+      "refunds": 29
+    },
+    {
+      "month": "2026-04",
+      "orders": 736,
+      "revenue": 3045568,
+      "visitors": 26689,
+      "refunds": 22
+    },
+    {
+      "month": "2026-05",
+      "orders": 697,
+      "revenue": 2556596,
+      "visitors": 27677,
+      "refunds": 16
+    },
+    {
+      "month": "2026-06",
+      "orders": 679,
+      "revenue": 2551682,
+      "visitors": 28049,
+      "refunds": 11
+    },
+    {
+      "month": "2026-07",
+      "orders": 718,
+      "revenue": 3149866,
+      "visitors": 25907,
+      "refunds": 23
+    },
+    {
+      "month": "2026-08",
+      "orders": 923,
+      "revenue": 3353259,
+      "visitors": 34917,
+      "refunds": 18
+    },
+    {
+      "month": "2026-09",
+      "orders": 1171,
+      "revenue": 4510692,
+      "visitors": 45800,
+      "refunds": 33
+    },
+    {
+      "month": "2026-10",
+      "orders": 1561,
+      "revenue": 5630527,
+      "visitors": 62109,
+      "refunds": 33
+    },
+    {
+      "month": "2026-11",
+      "orders": 1758,
+      "revenue": 6982776,
+      "visitors": 68635,
+      "refunds": 34
+    },
+    {
+      "month": "2026-12",
+      "orders": 674,
+      "revenue": 2564570,
+      "visitors": 25255,
+      "refunds": 22
+    }
+  ],
+  "products": [
+    {
+      "id": "P-101",
+      "sku": "SP-AUD-1000",
+      "name": "Aurora Wireless Earbuds",
+      "category": "Audio",
+      "price": 3499,
+      "stock": 97,
+      "reorderLevel": 20,
+      "rating": 4.5
+    },
+    {
+      "id": "P-102",
+      "sku": "SP-WEA-1037",
+      "name": "Nimbus Smartwatch S2",
+      "category": "Wearables",
+      "price": 8999,
+      "stock": 65,
+      "reorderLevel": 25,
+      "rating": 3.9
+    },
+    {
+      "id": "P-103",
+      "sku": "SP-WEA-1074",
+      "name": "Pulse Fitness Band",
+      "category": "Wearables",
+      "price": 2499,
+      "stock": 18,
+      "reorderLevel": 25,
+      "rating": 4
+    },
+    {
+      "id": "P-104",
+      "sku": "SP-ACC-1111",
+      "name": "Volt 20K Power Bank",
+      "category": "Accessories",
+      "price": 1899,
+      "stock": 36,
+      "reorderLevel": 15,
+      "rating": 4.5
+    },
+    {
+      "id": "P-105",
+      "sku": "SP-AUD-1148",
+      "name": "Echo Mini Speaker",
+      "category": "Audio",
+      "price": 2799,
+      "stock": 52,
+      "reorderLevel": 20,
+      "rating": 3.9
+    },
+    {
+      "id": "P-106",
+      "sku": "SP-COM-1185",
+      "name": "Arc Mechanical Keyboard",
+      "category": "Computing",
+      "price": 5499,
+      "stock": 120,
+      "reorderLevel": 20,
+      "rating": 4.9
+    },
+    {
+      "id": "P-107",
+      "sku": "SP-COM-1222",
+      "name": "Glide Wireless Mouse",
+      "category": "Computing",
+      "price": 1299,
+      "stock": 30,
+      "reorderLevel": 25,
+      "rating": 3.9
+    },
+    {
+      "id": "P-108",
+      "sku": "SP-COM-1259",
+      "name": "Lumen 4K Webcam",
+      "category": "Computing",
+      "price": 6499,
+      "stock": 13,
+      "reorderLevel": 20,
+      "rating": 4.9
+    },
+    {
+      "id": "P-109",
+      "sku": "SP-AUD-1296",
+      "name": "Halo ANC Headphones",
+      "category": "Audio",
+      "price": 11999,
+      "stock": 207,
+      "reorderLevel": 30,
+      "rating": 4
+    },
+    {
+      "id": "P-110",
+      "sku": "SP-ACC-1333",
+      "name": "Snap USB-C Hub 7-in-1",
+      "category": "Accessories",
+      "price": 2299,
+      "stock": 122,
+      "reorderLevel": 20,
+      "rating": 4
+    },
+    {
+      "id": "P-111",
+      "sku": "SP-ACC-1370",
+      "name": "Orbit Phone Stand",
+      "category": "Accessories",
+      "price": 699,
+      "stock": 0,
+      "reorderLevel": 25,
+      "rating": 4.8
+    },
+    {
+      "id": "P-112",
+      "sku": "SP-WEA-1407",
+      "name": "Drift Smart Ring",
+      "category": "Wearables",
+      "price": 14999,
+      "stock": 241,
+      "reorderLevel": 20,
+      "rating": 3.7
+    }
+  ],
+  "customers": [
+    {
+      "id": "C-2001",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma74@example.com",
+      "city": "Chennai",
+      "state": "TN",
+      "joined": "2026-12-04",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2002",
+      "name": "Diya Chopra",
+      "email": "diya.chopra37@example.com",
+      "city": "Kolkata",
+      "state": "WB",
+      "joined": "2026-12-05",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2003",
+      "name": "Kabir Chopra",
+      "email": "kabir.chopra83@example.com",
+      "city": "Mumbai",
+      "state": "MH",
+      "joined": "2026-12-02",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2004",
+      "name": "Ananya Das",
+      "email": "ananya.das60@example.com",
+      "city": "Mumbai",
+      "state": "MH",
+      "joined": "2026-12-02",
+      "tier": "Gold"
+    },
+    {
+      "id": "C-2005",
+      "name": "Vihaan Joshi",
+      "email": "vihaan.joshi50@example.com",
+      "city": "Pune",
+      "state": "MH",
+      "joined": "2026-12-06",
+      "tier": "Gold"
+    },
+    {
+      "id": "C-2006",
+      "name": "Isha Joshi",
+      "email": "isha.joshi96@example.com",
+      "city": "Pune",
+      "state": "MH",
+      "joined": "2026-11-04",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2007",
+      "name": "Rohan Sharma",
+      "email": "rohan.sharma95@example.com",
+      "city": "Mumbai",
+      "state": "MH",
+      "joined": "2026-11-10",
+      "tier": "Platinum"
+    },
+    {
+      "id": "C-2008",
+      "name": "Meera Reddy",
+      "email": "meera.reddy59@example.com",
+      "city": "Mumbai",
+      "state": "MH",
+      "joined": "2026-11-06",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2009",
+      "name": "Arjun Chopra",
+      "email": "arjun.chopra96@example.com",
+      "city": "Jaipur",
+      "state": "RJ",
+      "joined": "2026-11-10",
+      "tier": "Gold"
+    },
+    {
+      "id": "C-2010",
+      "name": "Sara Verma",
+      "email": "sara.verma55@example.com",
+      "city": "Hyderabad",
+      "state": "TS",
+      "joined": "2025-09-29",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2011",
+      "name": "Kunal Verma",
+      "email": "kunal.verma79@example.com",
+      "city": "Jaipur",
+      "state": "RJ",
+      "joined": "2025-02-01",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2012",
+      "name": "Priya Chopra",
+      "email": "priya.chopra46@example.com",
+      "city": "Kochi",
+      "state": "KL",
+      "joined": "2025-12-18",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2013",
+      "name": "Neha Khan",
+      "email": "neha.khan56@example.com",
+      "city": "Jaipur",
+      "state": "RJ",
+      "joined": "2025-03-05",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2014",
+      "name": "Aditya Iyer",
+      "email": "aditya.iyer84@example.com",
+      "city": "Delhi",
+      "state": "DL",
+      "joined": "2025-01-13",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2015",
+      "name": "Riya Nair",
+      "email": "riya.nair20@example.com",
+      "city": "Ahmedabad",
+      "state": "GJ",
+      "joined": "2025-04-13",
+      "tier": "Gold"
+    },
+    {
+      "id": "C-2016",
+      "name": "Farhan Verma",
+      "email": "farhan.verma13@example.com",
+      "city": "Bengaluru",
+      "state": "KA",
+      "joined": "2025-10-29",
+      "tier": "Gold"
+    },
+    {
+      "id": "C-2017",
+      "name": "Tara Singh",
+      "email": "tara.singh32@example.com",
+      "city": "Hyderabad",
+      "state": "TS",
+      "joined": "2026-05-30",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2018",
+      "name": "Dev Verma",
+      "email": "dev.verma40@example.com",
+      "city": "Chennai",
+      "state": "TN",
+      "joined": "2026-09-18",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2019",
+      "name": "Zoya Verma",
+      "email": "zoya.verma75@example.com",
+      "city": "Jaipur",
+      "state": "RJ",
+      "joined": "2025-09-02",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2020",
+      "name": "Nikhil Khan",
+      "email": "nikhil.khan6@example.com",
+      "city": "Delhi",
+      "state": "DL",
+      "joined": "2026-05-30",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2021",
+      "name": "Anika Chopra",
+      "email": "anika.chopra98@example.com",
+      "city": "Mumbai",
+      "state": "MH",
+      "joined": "2025-05-10",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2022",
+      "name": "Yash Reddy",
+      "email": "yash.reddy90@example.com",
+      "city": "Mumbai",
+      "state": "MH",
+      "joined": "2026-04-03",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2023",
+      "name": "Sneha Patel",
+      "email": "sneha.patel58@example.com",
+      "city": "Bengaluru",
+      "state": "KA",
+      "joined": "2025-10-04",
+      "tier": "Platinum"
+    },
+    {
+      "id": "C-2024",
+      "name": "Rahul Nair",
+      "email": "rahul.nair67@example.com",
+      "city": "Pune",
+      "state": "MH",
+      "joined": "2025-10-10",
+      "tier": "Gold"
+    },
+    {
+      "id": "C-2025",
+      "name": "Kavya Menon",
+      "email": "kavya.menon74@example.com",
+      "city": "Delhi",
+      "state": "DL",
+      "joined": "2025-08-23",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2026",
+      "name": "Imran Nair",
+      "email": "imran.nair13@example.com",
+      "city": "Delhi",
+      "state": "DL",
+      "joined": "2026-01-21",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2027",
+      "name": "Pooja Nair",
+      "email": "pooja.nair46@example.com",
+      "city": "Bengaluru",
+      "state": "KA",
+      "joined": "2026-01-05",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2028",
+      "name": "Siddharth Khan",
+      "email": "siddharth.khan69@example.com",
+      "city": "Hyderabad",
+      "state": "TS",
+      "joined": "2025-08-07",
+      "tier": "Standard"
+    },
+    {
+      "id": "C-2029",
+      "name": "Lavanya Iyer",
+      "email": "lavanya.iyer93@example.com",
+      "city": "Hyderabad",
+      "state": "TS",
+      "joined": "2025-04-02",
+      "tier": "Gold"
+    },
+    {
+      "id": "C-2030",
+      "name": "Om Kulkarni",
+      "email": "om.kulkarni40@example.com",
+      "city": "Mumbai",
+      "state": "MH",
+      "joined": "2026-04-20",
+      "tier": "Platinum"
+    }
+  ],
+  "orders": [
+    {
+      "id": "SP-10435",
+      "customerId": "C-2007",
+      "placedAt": "2026-12-10T12:02:00.000Z",
+      "status": "Processing",
+      "channel": "Retail POS",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 2499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2499
+    },
+    {
+      "id": "SP-10511",
+      "customerId": "C-2029",
+      "placedAt": "2026-12-10T12:01:00.000Z",
+      "status": "Pending",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        },
+        {
+          "productId": "P-110",
+          "qty": 2,
+          "price": 2299
+        }
+      ],
+      "subtotal": 10896,
+      "shipping": 0,
+      "discount": 0,
+      "total": 10896
+    },
+    {
+      "id": "SP-10559",
+      "customerId": "C-2002",
+      "placedAt": "2026-12-10T11:09:00.000Z",
+      "status": "Pending",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 11999,
+      "shipping": 0,
+      "discount": 1200,
+      "total": 10799
+    },
+    {
+      "id": "SP-10429",
+      "customerId": "C-2029",
+      "placedAt": "2026-12-10T11:09:00.000Z",
+      "status": "Pending",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        },
+        {
+          "productId": "P-109",
+          "qty": 3,
+          "price": 11999
+        }
+      ],
+      "subtotal": 41095,
+      "shipping": 0,
+      "discount": 6164,
+      "total": 34931
+    },
+    {
+      "id": "SP-10433",
+      "customerId": "C-2002",
+      "placedAt": "2026-12-10T07:18:00.000Z",
+      "status": "Cancelled",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 3,
+          "price": 2799
+        }
+      ],
+      "subtotal": 8397,
+      "shipping": 0,
+      "discount": 0,
+      "total": 8397
+    },
+    {
+      "id": "SP-10485",
+      "customerId": "C-2021",
+      "placedAt": "2026-12-10T07:04:00.000Z",
+      "status": "Pending",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        },
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        },
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 18197,
+      "shipping": 0,
+      "discount": 0,
+      "total": 18197
+    },
+    {
+      "id": "SP-10424",
+      "customerId": "C-2003",
+      "placedAt": "2026-12-10T01:35:00.000Z",
+      "status": "Processing",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "P-102",
+          "qty": 1,
+          "price": 8999
+        }
+      ],
+      "subtotal": 11298,
+      "shipping": 0,
+      "discount": 1695,
+      "total": 9603
+    },
+    {
+      "id": "SP-10450",
+      "customerId": "C-2018",
+      "placedAt": "2026-12-09T23:34:00.000Z",
+      "status": "Processing",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 2,
+          "price": 1299
+        }
+      ],
+      "subtotal": 2598,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2598
+    },
+    {
+      "id": "SP-10490",
+      "customerId": "C-2020",
+      "placedAt": "2026-12-09T19:45:00.000Z",
+      "status": "Processing",
+      "channel": "Website",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        },
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 14798,
+      "shipping": 0,
+      "discount": 0,
+      "total": 14798
+    },
+    {
+      "id": "SP-10519",
+      "customerId": "C-2013",
+      "placedAt": "2026-12-09T14:22:00.000Z",
+      "status": "Processing",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1,
+          "price": 14999
+        }
+      ],
+      "subtotal": 14999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 14999
+    },
+    {
+      "id": "SP-10534",
+      "customerId": "C-2013",
+      "placedAt": "2026-12-09T04:30:00.000Z",
+      "status": "Cancelled",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 4398,
+      "shipping": 0,
+      "discount": 0,
+      "total": 4398
+    },
+    {
+      "id": "SP-10479",
+      "customerId": "C-2028",
+      "placedAt": "2026-12-09T02:14:00.000Z",
+      "status": "Pending",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "subtotal": 2299,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2299
+    },
+    {
+      "id": "SP-10480",
+      "customerId": "C-2010",
+      "placedAt": "2026-12-09T01:56:00.000Z",
+      "status": "Pending",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 3499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 3499
+    },
+    {
+      "id": "SP-10441",
+      "customerId": "C-2003",
+      "placedAt": "2026-12-08T23:54:00.000Z",
+      "status": "Shipped",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 3499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 3499
+    },
+    {
+      "id": "SP-10488",
+      "customerId": "C-2008",
+      "placedAt": "2026-12-08T22:13:00.000Z",
+      "status": "Processing",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        },
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        },
+        {
+          "productId": "P-112",
+          "qty": 3,
+          "price": 14999
+        }
+      ],
+      "subtotal": 52995,
+      "shipping": 0,
+      "discount": 0,
+      "total": 52995
+    },
+    {
+      "id": "SP-10445",
+      "customerId": "C-2025",
+      "placedAt": "2026-12-08T12:21:00.000Z",
+      "status": "Shipped",
+      "channel": "Retail POS",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 8398,
+      "shipping": 0,
+      "discount": 0,
+      "total": 8398
+    },
+    {
+      "id": "SP-10522",
+      "customerId": "C-2029",
+      "placedAt": "2026-12-08T05:04:00.000Z",
+      "status": "Processing",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 11999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 11999
+    },
+    {
+      "id": "SP-10523",
+      "customerId": "C-2013",
+      "placedAt": "2026-12-08T00:08:00.000Z",
+      "status": "Cancelled",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 2,
+          "price": 2799
+        },
+        {
+          "productId": "P-102",
+          "qty": 3,
+          "price": 8999
+        }
+      ],
+      "subtotal": 32595,
+      "shipping": 0,
+      "discount": 1630,
+      "total": 30965
+    },
+    {
+      "id": "SP-10546",
+      "customerId": "C-2013",
+      "placedAt": "2026-12-07T12:28:00.000Z",
+      "status": "Shipped",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        },
+        {
+          "productId": "P-107",
+          "qty": 2,
+          "price": 1299
+        }
+      ],
+      "subtotal": 10996,
+      "shipping": 0,
+      "discount": 0,
+      "total": 10996
+    },
+    {
+      "id": "SP-10434",
+      "customerId": "C-2024",
+      "placedAt": "2026-12-07T04:14:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 975,
+      "total": 5524
+    },
+    {
+      "id": "SP-10525",
+      "customerId": "C-2009",
+      "placedAt": "2026-12-07T01:07:00.000Z",
+      "status": "Cancelled",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1,
+          "price": 14999
+        }
+      ],
+      "subtotal": 14999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 14999
+    },
+    {
+      "id": "SP-10513",
+      "customerId": "C-2016",
+      "placedAt": "2026-12-06T23:04:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 3499,
+      "shipping": 0,
+      "discount": 350,
+      "total": 3149
+    },
+    {
+      "id": "SP-10544",
+      "customerId": "C-2022",
+      "placedAt": "2026-12-06T13:52:00.000Z",
+      "status": "Cancelled",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        },
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 9298,
+      "shipping": 0,
+      "discount": 0,
+      "total": 9298
+    },
+    {
+      "id": "SP-10507",
+      "customerId": "C-2017",
+      "placedAt": "2026-12-06T12:31:00.000Z",
+      "status": "Processing",
+      "channel": "Website",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 3,
+          "price": 11999
+        }
+      ],
+      "subtotal": 35997,
+      "shipping": 0,
+      "discount": 0,
+      "total": 35997
+    },
+    {
+      "id": "SP-10449",
+      "customerId": "C-2001",
+      "placedAt": "2026-12-06T07:15:00.000Z",
+      "status": "Cancelled",
+      "channel": "Retail POS",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2799
+    },
+    {
+      "id": "SP-10469",
+      "customerId": "C-2017",
+      "placedAt": "2026-12-05T19:15:00.000Z",
+      "status": "Shipped",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 2499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2499
+    },
+    {
+      "id": "SP-10536",
+      "customerId": "C-2018",
+      "placedAt": "2026-12-05T10:40:00.000Z",
+      "status": "Cancelled",
+      "channel": "Marketplace",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1,
+          "price": 14999
+        },
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 26998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 26998
+    },
+    {
+      "id": "SP-10492",
+      "customerId": "C-2026",
+      "placedAt": "2026-12-05T07:39:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 11999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 11999
+    },
+    {
+      "id": "SP-10478",
+      "customerId": "C-2014",
+      "placedAt": "2026-12-05T00:49:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "subtotal": 1899,
+      "shipping": 99,
+      "discount": 0,
+      "total": 1998
+    },
+    {
+      "id": "SP-10468",
+      "customerId": "C-2021",
+      "placedAt": "2026-12-04T13:50:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        },
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        },
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 4497,
+      "shipping": 0,
+      "discount": 0,
+      "total": 4497
+    },
+    {
+      "id": "SP-10431",
+      "customerId": "C-2023",
+      "placedAt": "2026-12-04T10:08:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 1,
+          "price": 8999
+        }
+      ],
+      "subtotal": 8999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 8999
+    },
+    {
+      "id": "SP-10545",
+      "customerId": "C-2026",
+      "placedAt": "2026-12-04T08:28:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6499
+    },
+    {
+      "id": "SP-10498",
+      "customerId": "C-2016",
+      "placedAt": "2026-12-04T07:59:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        },
+        {
+          "productId": "P-110",
+          "qty": 3,
+          "price": 2299
+        },
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 16195,
+      "shipping": 0,
+      "discount": 0,
+      "total": 16195
+    },
+    {
+      "id": "SP-10548",
+      "customerId": "C-2014",
+      "placedAt": "2026-12-03T15:16:00.000Z",
+      "status": "Refunded",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 5798,
+      "shipping": 0,
+      "discount": 290,
+      "total": 5508
+    },
+    {
+      "id": "SP-10465",
+      "customerId": "C-2008",
+      "placedAt": "2026-12-03T13:46:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 2,
+          "price": 1899
+        },
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 7396,
+      "shipping": 0,
+      "discount": 0,
+      "total": 7396
+    },
+    {
+      "id": "SP-10442",
+      "customerId": "C-2005",
+      "placedAt": "2026-12-03T04:26:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 2,
+          "price": 3499
+        },
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 12497,
+      "shipping": 0,
+      "discount": 0,
+      "total": 12497
+    },
+    {
+      "id": "SP-10474",
+      "customerId": "C-2003",
+      "placedAt": "2026-12-02T03:40:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 2,
+          "price": 2299
+        },
+        {
+          "productId": "P-102",
+          "qty": 1,
+          "price": 8999
+        }
+      ],
+      "subtotal": 13597,
+      "shipping": 0,
+      "discount": 2040,
+      "total": 11557
+    },
+    {
+      "id": "SP-10512",
+      "customerId": "C-2024",
+      "placedAt": "2026-12-01T21:39:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 280,
+      "total": 2519
+    },
+    {
+      "id": "SP-10487",
+      "customerId": "C-2019",
+      "placedAt": "2026-12-01T04:48:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        },
+        {
+          "productId": "P-112",
+          "qty": 1,
+          "price": 14999
+        }
+      ],
+      "subtotal": 17597,
+      "shipping": 0,
+      "discount": 0,
+      "total": 17597
+    },
+    {
+      "id": "SP-10481",
+      "customerId": "C-2025",
+      "placedAt": "2026-11-30T17:53:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 2499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2499
+    },
+    {
+      "id": "SP-10463",
+      "customerId": "C-2013",
+      "placedAt": "2026-11-30T13:21:00.000Z",
+      "status": "Cancelled",
+      "channel": "Mobile App",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        },
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 16797,
+      "shipping": 0,
+      "discount": 0,
+      "total": 16797
+    },
+    {
+      "id": "SP-10543",
+      "customerId": "C-2015",
+      "placedAt": "2026-11-30T12:09:00.000Z",
+      "status": "Refunded",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 280,
+      "total": 2519
+    },
+    {
+      "id": "SP-10447",
+      "customerId": "C-2004",
+      "placedAt": "2026-11-29T11:39:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2799
+    },
+    {
+      "id": "SP-10427",
+      "customerId": "C-2013",
+      "placedAt": "2026-11-29T05:23:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 1299,
+      "shipping": 99,
+      "discount": 65,
+      "total": 1333
+    },
+    {
+      "id": "SP-10549",
+      "customerId": "C-2017",
+      "placedAt": "2026-11-27T13:01:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        },
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 10197,
+      "shipping": 0,
+      "discount": 510,
+      "total": 9687
+    },
+    {
+      "id": "SP-10423",
+      "customerId": "C-2002",
+      "placedAt": "2026-11-27T06:45:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 2,
+          "price": 699
+        },
+        {
+          "productId": "P-112",
+          "qty": 1,
+          "price": 14999
+        },
+        {
+          "productId": "P-105",
+          "qty": 3,
+          "price": 2799
+        }
+      ],
+      "subtotal": 24794,
+      "shipping": 0,
+      "discount": 1240,
+      "total": 23554
+    },
+    {
+      "id": "SP-10537",
+      "customerId": "C-2013",
+      "placedAt": "2026-11-27T01:57:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 2,
+          "price": 2799
+        },
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 9097,
+      "shipping": 0,
+      "discount": 455,
+      "total": 8642
+    },
+    {
+      "id": "SP-10497",
+      "customerId": "C-2020",
+      "placedAt": "2026-11-26T17:33:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 650,
+      "total": 5849
+    },
+    {
+      "id": "SP-10526",
+      "customerId": "C-2027",
+      "placedAt": "2026-11-26T12:49:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 5499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 5499
+    },
+    {
+      "id": "SP-10454",
+      "customerId": "C-2026",
+      "placedAt": "2026-11-26T10:11:00.000Z",
+      "status": "Refunded",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        },
+        {
+          "productId": "P-106",
+          "qty": 2,
+          "price": 5499
+        }
+      ],
+      "subtotal": 11697,
+      "shipping": 0,
+      "discount": 0,
+      "total": 11697
+    },
+    {
+      "id": "SP-10503",
+      "customerId": "C-2003",
+      "placedAt": "2026-11-26T08:50:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        },
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        },
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 10597,
+      "shipping": 0,
+      "discount": 0,
+      "total": 10597
+    },
+    {
+      "id": "SP-10558",
+      "customerId": "C-2012",
+      "placedAt": "2026-11-26T04:36:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 1299,
+      "shipping": 99,
+      "discount": 0,
+      "total": 1398
+    },
+    {
+      "id": "SP-10438",
+      "customerId": "C-2012",
+      "placedAt": "2026-11-26T04:13:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 1,
+          "price": 8999
+        }
+      ],
+      "subtotal": 8999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 8999
+    },
+    {
+      "id": "SP-10489",
+      "customerId": "C-2016",
+      "placedAt": "2026-11-25T20:38:00.000Z",
+      "status": "Refunded",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "subtotal": 699,
+      "shipping": 99,
+      "discount": 35,
+      "total": 763
+    },
+    {
+      "id": "SP-10538",
+      "customerId": "C-2003",
+      "placedAt": "2026-11-25T16:47:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "subtotal": 699,
+      "shipping": 99,
+      "discount": 0,
+      "total": 798
+    },
+    {
+      "id": "SP-10443",
+      "customerId": "C-2009",
+      "placedAt": "2026-11-25T14:01:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        },
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 13897,
+      "shipping": 0,
+      "discount": 695,
+      "total": 13202
+    },
+    {
+      "id": "SP-10495",
+      "customerId": "C-2010",
+      "placedAt": "2026-11-24T11:20:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 2,
+          "price": 3499
+        },
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "P-104",
+          "qty": 2,
+          "price": 1899
+        }
+      ],
+      "subtotal": 13095,
+      "shipping": 0,
+      "discount": 0,
+      "total": 13095
+    },
+    {
+      "id": "SP-10453",
+      "customerId": "C-2012",
+      "placedAt": "2026-11-23T07:25:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "subtotal": 1899,
+      "shipping": 99,
+      "discount": 0,
+      "total": 1998
+    },
+    {
+      "id": "SP-10467",
+      "customerId": "C-2027",
+      "placedAt": "2026-11-23T00:38:00.000Z",
+      "status": "Shipped",
+      "channel": "Website",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 2,
+          "price": 5499
+        }
+      ],
+      "subtotal": 10998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 10998
+    },
+    {
+      "id": "SP-10452",
+      "customerId": "C-2017",
+      "placedAt": "2026-11-22T23:14:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 2499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2499
+    },
+    {
+      "id": "SP-10437",
+      "customerId": "C-2016",
+      "placedAt": "2026-11-22T19:59:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        },
+        {
+          "productId": "P-109",
+          "qty": 3,
+          "price": 11999
+        },
+        {
+          "productId": "P-111",
+          "qty": 2,
+          "price": 699
+        }
+      ],
+      "subtotal": 42894,
+      "shipping": 0,
+      "discount": 0,
+      "total": 42894
+    },
+    {
+      "id": "SP-10476",
+      "customerId": "C-2002",
+      "placedAt": "2026-11-22T17:28:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "subtotal": 1899,
+      "shipping": 99,
+      "discount": 0,
+      "total": 1998
+    },
+    {
+      "id": "SP-10530",
+      "customerId": "C-2020",
+      "placedAt": "2026-11-22T01:08:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        },
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 11998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 11998
+    },
+    {
+      "id": "SP-10440",
+      "customerId": "C-2013",
+      "placedAt": "2026-11-21T20:01:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 6298,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6298
+    },
+    {
+      "id": "SP-10458",
+      "customerId": "C-2010",
+      "placedAt": "2026-11-21T13:31:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 2,
+          "price": 1299
+        }
+      ],
+      "subtotal": 2598,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2598
+    },
+    {
+      "id": "SP-10547",
+      "customerId": "C-2005",
+      "placedAt": "2026-11-21T12:14:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 2,
+          "price": 11999
+        },
+        {
+          "productId": "P-111",
+          "qty": 2,
+          "price": 699
+        }
+      ],
+      "subtotal": 25396,
+      "shipping": 0,
+      "discount": 0,
+      "total": 25396
+    },
+    {
+      "id": "SP-10496",
+      "customerId": "C-2016",
+      "placedAt": "2026-11-21T12:14:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1,
+          "price": 14999
+        }
+      ],
+      "subtotal": 14999,
+      "shipping": 0,
+      "discount": 2250,
+      "total": 12749
+    },
+    {
+      "id": "SP-10426",
+      "customerId": "C-2014",
+      "placedAt": "2026-11-21T04:04:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6499
+    },
+    {
+      "id": "SP-10541",
+      "customerId": "C-2023",
+      "placedAt": "2026-11-21T00:28:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 4698,
+      "shipping": 0,
+      "discount": 235,
+      "total": 4463
+    },
+    {
+      "id": "SP-10421",
+      "customerId": "C-2009",
+      "placedAt": "2026-11-20T15:13:00.000Z",
+      "status": "Shipped",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 1299,
+      "shipping": 99,
+      "discount": 65,
+      "total": 1333
+    },
+    {
+      "id": "SP-10446",
+      "customerId": "C-2006",
+      "placedAt": "2026-11-20T12:43:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 5499,
+      "shipping": 0,
+      "discount": 825,
+      "total": 4674
+    },
+    {
+      "id": "SP-10505",
+      "customerId": "C-2030",
+      "placedAt": "2026-11-20T05:09:00.000Z",
+      "status": "Shipped",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        },
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 18498,
+      "shipping": 0,
+      "discount": 0,
+      "total": 18498
+    },
+    {
+      "id": "SP-10500",
+      "customerId": "C-2017",
+      "placedAt": "2026-11-20T01:08:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6499
+    },
+    {
+      "id": "SP-10515",
+      "customerId": "C-2029",
+      "placedAt": "2026-11-19T22:27:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 2,
+          "price": 14999
+        }
+      ],
+      "subtotal": 29998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 29998
+    },
+    {
+      "id": "SP-10493",
+      "customerId": "C-2007",
+      "placedAt": "2026-11-19T07:57:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "subtotal": 2299,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2299
+    },
+    {
+      "id": "SP-10509",
+      "customerId": "C-2001",
+      "placedAt": "2026-11-19T00:56:00.000Z",
+      "status": "Shipped",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        },
+        {
+          "productId": "P-110",
+          "qty": 3,
+          "price": 2299
+        },
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 11095,
+      "shipping": 0,
+      "discount": 1664,
+      "total": 9431
+    },
+    {
+      "id": "SP-10457",
+      "customerId": "C-2001",
+      "placedAt": "2026-11-17T20:26:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6499
+    },
+    {
+      "id": "SP-10462",
+      "customerId": "C-2026",
+      "placedAt": "2026-11-16T21:47:00.000Z",
+      "status": "Cancelled",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "subtotal": 2299,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2299
+    },
+    {
+      "id": "SP-10560",
+      "customerId": "C-2011",
+      "placedAt": "2026-11-16T17:36:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 2,
+          "price": 5499
+        },
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        },
+        {
+          "productId": "P-110",
+          "qty": 3,
+          "price": 2299
+        }
+      ],
+      "subtotal": 19194,
+      "shipping": 0,
+      "discount": 960,
+      "total": 18234
+    },
+    {
+      "id": "SP-10475",
+      "customerId": "C-2027",
+      "placedAt": "2026-11-16T14:44:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 2,
+          "price": 8999
+        }
+      ],
+      "subtotal": 17998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 17998
+    },
+    {
+      "id": "SP-10460",
+      "customerId": "C-2014",
+      "placedAt": "2026-11-16T05:22:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 2,
+          "price": 2799
+        }
+      ],
+      "subtotal": 5598,
+      "shipping": 0,
+      "discount": 840,
+      "total": 4758
+    },
+    {
+      "id": "SP-10451",
+      "customerId": "C-2013",
+      "placedAt": "2026-11-15T19:01:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 4698,
+      "shipping": 0,
+      "discount": 0,
+      "total": 4698
+    },
+    {
+      "id": "SP-10436",
+      "customerId": "C-2004",
+      "placedAt": "2026-11-15T00:34:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        },
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 17498,
+      "shipping": 0,
+      "discount": 0,
+      "total": 17498
+    },
+    {
+      "id": "SP-10428",
+      "customerId": "C-2022",
+      "placedAt": "2026-11-14T18:50:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 1299,
+      "shipping": 99,
+      "discount": 130,
+      "total": 1268
+    },
+    {
+      "id": "SP-10471",
+      "customerId": "C-2030",
+      "placedAt": "2026-11-14T07:34:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 3,
+          "price": 5499
+        }
+      ],
+      "subtotal": 16497,
+      "shipping": 0,
+      "discount": 0,
+      "total": 16497
+    },
+    {
+      "id": "SP-10477",
+      "customerId": "C-2022",
+      "placedAt": "2026-11-14T06:41:00.000Z",
+      "status": "Shipped",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 2,
+          "price": 8999
+        }
+      ],
+      "subtotal": 17998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 17998
+    },
+    {
+      "id": "SP-10506",
+      "customerId": "C-2021",
+      "placedAt": "2026-11-13T15:54:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        },
+        {
+          "productId": "P-105",
+          "qty": 2,
+          "price": 2799
+        }
+      ],
+      "subtotal": 6297,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6297
+    },
+    {
+      "id": "SP-10520",
+      "customerId": "C-2004",
+      "placedAt": "2026-11-12T09:44:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        },
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 16397,
+      "shipping": 0,
+      "discount": 820,
+      "total": 15577
+    },
+    {
+      "id": "SP-10528",
+      "customerId": "C-2010",
+      "placedAt": "2026-11-10T03:28:00.000Z",
+      "status": "Cancelled",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 11999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 11999
+    },
+    {
+      "id": "SP-10444",
+      "customerId": "C-2010",
+      "placedAt": "2026-11-10T02:58:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6499
+    },
+    {
+      "id": "SP-10518",
+      "customerId": "C-2030",
+      "placedAt": "2026-11-09T22:00:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        },
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 5998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 5998
+    },
+    {
+      "id": "SP-10466",
+      "customerId": "C-2002",
+      "placedAt": "2026-11-09T15:42:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 11999,
+      "shipping": 0,
+      "discount": 600,
+      "total": 11399
+    },
+    {
+      "id": "SP-10432",
+      "customerId": "C-2005",
+      "placedAt": "2026-11-09T07:45:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 1299,
+      "shipping": 99,
+      "discount": 0,
+      "total": 1398
+    },
+    {
+      "id": "SP-10455",
+      "customerId": "C-2026",
+      "placedAt": "2026-11-08T18:39:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 3,
+          "price": 2799
+        }
+      ],
+      "subtotal": 8397,
+      "shipping": 0,
+      "discount": 0,
+      "total": 8397
+    },
+    {
+      "id": "SP-10553",
+      "customerId": "C-2017",
+      "placedAt": "2026-11-08T01:30:00.000Z",
+      "status": "Shipped",
+      "channel": "Mobile App",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        },
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 3798,
+      "shipping": 0,
+      "discount": 570,
+      "total": 3228
+    },
+    {
+      "id": "SP-10517",
+      "customerId": "C-2018",
+      "placedAt": "2026-11-07T20:03:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "subtotal": 2299,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2299
+    },
+    {
+      "id": "SP-10484",
+      "customerId": "C-2021",
+      "placedAt": "2026-11-06T15:15:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 2499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2499
+    },
+    {
+      "id": "SP-10542",
+      "customerId": "C-2016",
+      "placedAt": "2026-11-06T06:16:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2799
+    },
+    {
+      "id": "SP-10425",
+      "customerId": "C-2029",
+      "placedAt": "2026-11-06T04:01:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        },
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "subtotal": 4698,
+      "shipping": 0,
+      "discount": 0,
+      "total": 4698
+    },
+    {
+      "id": "SP-10521",
+      "customerId": "C-2022",
+      "placedAt": "2026-11-05T21:42:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        },
+        {
+          "productId": "P-112",
+          "qty": 1,
+          "price": 14999
+        },
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 23997,
+      "shipping": 0,
+      "discount": 2400,
+      "total": 21597
+    },
+    {
+      "id": "SP-10508",
+      "customerId": "C-2027",
+      "placedAt": "2026-11-05T18:38:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        },
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "subtotal": 1998,
+      "shipping": 99,
+      "discount": 0,
+      "total": 2097
+    },
+    {
+      "id": "SP-10514",
+      "customerId": "C-2003",
+      "placedAt": "2026-11-05T12:47:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "subtotal": 2299,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2299
+    },
+    {
+      "id": "SP-10555",
+      "customerId": "C-2028",
+      "placedAt": "2026-11-03T04:43:00.000Z",
+      "status": "Cancelled",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1,
+          "price": 14999
+        }
+      ],
+      "subtotal": 14999,
+      "shipping": 0,
+      "discount": 750,
+      "total": 14249
+    },
+    {
+      "id": "SP-10557",
+      "customerId": "C-2021",
+      "placedAt": "2026-11-02T21:14:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 2,
+          "price": 6499
+        },
+        {
+          "productId": "P-104",
+          "qty": 2,
+          "price": 1899
+        }
+      ],
+      "subtotal": 16796,
+      "shipping": 0,
+      "discount": 2519,
+      "total": 14277
+    },
+    {
+      "id": "SP-10439",
+      "customerId": "C-2010",
+      "placedAt": "2026-11-02T03:28:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 2,
+          "price": 3499
+        },
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 9497,
+      "shipping": 0,
+      "discount": 0,
+      "total": 9497
+    },
+    {
+      "id": "SP-10430",
+      "customerId": "C-2027",
+      "placedAt": "2026-11-01T23:07:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 2,
+          "price": 14999
+        }
+      ],
+      "subtotal": 29998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 29998
+    },
+    {
+      "id": "SP-10422",
+      "customerId": "C-2030",
+      "placedAt": "2026-10-31T05:24:00.000Z",
+      "status": "Cancelled",
+      "channel": "Retail POS",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 2,
+          "price": 2499
+        }
+      ],
+      "subtotal": 4998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 4998
+    },
+    {
+      "id": "SP-10502",
+      "customerId": "C-2027",
+      "placedAt": "2026-10-30T15:25:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 3499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 3499
+    },
+    {
+      "id": "SP-10473",
+      "customerId": "C-2019",
+      "placedAt": "2026-10-29T22:12:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 3499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 3499
+    },
+    {
+      "id": "SP-10510",
+      "customerId": "C-2030",
+      "placedAt": "2026-10-28T22:45:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "subtotal": 1899,
+      "shipping": 99,
+      "discount": 95,
+      "total": 1903
+    },
+    {
+      "id": "SP-10533",
+      "customerId": "C-2022",
+      "placedAt": "2026-10-28T02:59:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2799
+    },
+    {
+      "id": "SP-10504",
+      "customerId": "C-2028",
+      "placedAt": "2026-10-27T05:13:00.000Z",
+      "status": "Cancelled",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 5499,
+      "shipping": 0,
+      "discount": 550,
+      "total": 4949
+    },
+    {
+      "id": "SP-10486",
+      "customerId": "C-2028",
+      "placedAt": "2026-10-26T18:14:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 5499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 5499
+    },
+    {
+      "id": "SP-10550",
+      "customerId": "C-2016",
+      "placedAt": "2026-10-26T16:19:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 650,
+      "total": 5849
+    },
+    {
+      "id": "SP-10527",
+      "customerId": "C-2016",
+      "placedAt": "2026-10-26T00:50:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 3,
+          "price": 5499
+        },
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "subtotal": 17196,
+      "shipping": 0,
+      "discount": 0,
+      "total": 17196
+    },
+    {
+      "id": "SP-10501",
+      "customerId": "C-2001",
+      "placedAt": "2026-10-25T22:34:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1,
+          "price": 6499
+        }
+      ],
+      "subtotal": 6499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6499
+    },
+    {
+      "id": "SP-10464",
+      "customerId": "C-2016",
+      "placedAt": "2026-10-25T06:25:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "subtotal": 2499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2499
+    },
+    {
+      "id": "SP-10494",
+      "customerId": "C-2028",
+      "placedAt": "2026-10-25T02:07:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 3,
+          "price": 1299
+        },
+        {
+          "productId": "P-109",
+          "qty": 3,
+          "price": 11999
+        }
+      ],
+      "subtotal": 39894,
+      "shipping": 0,
+      "discount": 0,
+      "total": 39894
+    },
+    {
+      "id": "SP-10491",
+      "customerId": "C-2013",
+      "placedAt": "2026-10-22T13:58:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2799
+    },
+    {
+      "id": "SP-10499",
+      "customerId": "C-2030",
+      "placedAt": "2026-10-22T13:41:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        },
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "subtotal": 6198,
+      "shipping": 0,
+      "discount": 0,
+      "total": 6198
+    },
+    {
+      "id": "SP-10554",
+      "customerId": "C-2026",
+      "placedAt": "2026-10-21T20:09:00.000Z",
+      "status": "Refunded",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        },
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 16697,
+      "shipping": 0,
+      "discount": 0,
+      "total": 16697
+    },
+    {
+      "id": "SP-10532",
+      "customerId": "C-2002",
+      "placedAt": "2026-10-21T15:41:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 1299,
+      "shipping": 99,
+      "discount": 195,
+      "total": 1203
+    },
+    {
+      "id": "SP-10483",
+      "customerId": "C-2029",
+      "placedAt": "2026-10-21T15:20:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1,
+          "price": 5499
+        }
+      ],
+      "subtotal": 5499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 5499
+    },
+    {
+      "id": "SP-10531",
+      "customerId": "C-2013",
+      "placedAt": "2026-10-21T10:18:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 2,
+          "price": 699
+        }
+      ],
+      "subtotal": 1398,
+      "shipping": 99,
+      "discount": 0,
+      "total": 1497
+    },
+    {
+      "id": "SP-10448",
+      "customerId": "C-2008",
+      "placedAt": "2026-10-20T18:41:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "subtotal": 3499,
+      "shipping": 0,
+      "discount": 0,
+      "total": 3499
+    },
+    {
+      "id": "SP-10461",
+      "customerId": "C-2022",
+      "placedAt": "2026-10-20T03:13:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "P-111",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "subtotal": 2598,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2598
+    },
+    {
+      "id": "SP-10482",
+      "customerId": "C-2008",
+      "placedAt": "2026-10-18T21:57:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 2,
+          "price": 8999
+        }
+      ],
+      "subtotal": 17998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 17998
+    },
+    {
+      "id": "SP-10459",
+      "customerId": "C-2018",
+      "placedAt": "2026-10-18T14:06:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 2,
+          "price": 6499
+        }
+      ],
+      "subtotal": 12998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 12998
+    },
+    {
+      "id": "SP-10472",
+      "customerId": "C-2029",
+      "placedAt": "2026-10-18T06:16:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 2,
+          "price": 11999
+        }
+      ],
+      "subtotal": 23998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 23998
+    },
+    {
+      "id": "SP-10524",
+      "customerId": "C-2009",
+      "placedAt": "2026-10-18T03:57:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 1,
+          "price": 8999
+        }
+      ],
+      "subtotal": 8999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 8999
+    },
+    {
+      "id": "SP-10470",
+      "customerId": "C-2029",
+      "placedAt": "2026-10-17T15:26:00.000Z",
+      "status": "Delivered",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-111",
+          "qty": 2,
+          "price": 699
+        }
+      ],
+      "subtotal": 1398,
+      "shipping": 99,
+      "discount": 70,
+      "total": 1427
+    },
+    {
+      "id": "SP-10535",
+      "customerId": "C-2029",
+      "placedAt": "2026-10-17T02:14:00.000Z",
+      "status": "Refunded",
+      "channel": "Website",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 0,
+      "total": 2799
+    },
+    {
+      "id": "SP-10551",
+      "customerId": "C-2004",
+      "placedAt": "2026-10-16T20:42:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 1299,
+      "shipping": 99,
+      "discount": 130,
+      "total": 1268
+    },
+    {
+      "id": "SP-10540",
+      "customerId": "C-2022",
+      "placedAt": "2026-10-16T18:42:00.000Z",
+      "status": "Refunded",
+      "channel": "Marketplace",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-105",
+          "qty": 1,
+          "price": 2799
+        }
+      ],
+      "subtotal": 2799,
+      "shipping": 0,
+      "discount": 420,
+      "total": 2379
+    },
+    {
+      "id": "SP-10529",
+      "customerId": "C-2001",
+      "placedAt": "2026-10-16T04:53:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Card",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1,
+          "price": 11999
+        }
+      ],
+      "subtotal": 11999,
+      "shipping": 0,
+      "discount": 0,
+      "total": 11999
+    },
+    {
+      "id": "SP-10552",
+      "customerId": "C-2016",
+      "placedAt": "2026-10-16T01:53:00.000Z",
+      "status": "Delivered",
+      "channel": "Marketplace",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 3,
+          "price": 14999
+        }
+      ],
+      "subtotal": 44997,
+      "shipping": 0,
+      "discount": 0,
+      "total": 44997
+    },
+    {
+      "id": "SP-10456",
+      "customerId": "C-2006",
+      "placedAt": "2026-10-15T15:26:00.000Z",
+      "status": "Cancelled",
+      "channel": "Website",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "P-102",
+          "qty": 1,
+          "price": 8999
+        }
+      ],
+      "subtotal": 12498,
+      "shipping": 0,
+      "discount": 0,
+      "total": 12498
+    },
+    {
+      "id": "SP-10516",
+      "customerId": "C-2025",
+      "placedAt": "2026-10-13T14:25:00.000Z",
+      "status": "Delivered",
+      "channel": "Retail POS",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 2,
+          "price": 5499
+        }
+      ],
+      "subtotal": 10998,
+      "shipping": 0,
+      "discount": 1100,
+      "total": 9898
+    },
+    {
+      "id": "SP-10556",
+      "customerId": "C-2029",
+      "placedAt": "2026-10-12T22:09:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "UPI",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "subtotal": 1299,
+      "shipping": 99,
+      "discount": 0,
+      "total": 1398
+    },
+    {
+      "id": "SP-10539",
+      "customerId": "C-2018",
+      "placedAt": "2026-10-11T14:54:00.000Z",
+      "status": "Delivered",
+      "channel": "Mobile App",
+      "payment": "Net Banking",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 2,
+          "price": 5499
+        }
+      ],
+      "subtotal": 10998,
+      "shipping": 0,
+      "discount": 0,
+      "total": 10998
+    }
+  ]
+}
