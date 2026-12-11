@@ -1,5 +1,7 @@
 # Builds the site and publishes dist/ to GitHub Pages on every push to main.
-# One-time setup: repo Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# One-time setup (required, or the deploy job fails with "Not Found"):
+#   repo Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# Then re-run this workflow from the Actions tab (or push again).
 name: Deploy to GitHub Pages
 
 on:
@@ -20,15 +22,16 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
           cache: yarn
       - run: yarn install --frozen-lockfile
       - run: yarn test
       - run: npx vite build
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
 
